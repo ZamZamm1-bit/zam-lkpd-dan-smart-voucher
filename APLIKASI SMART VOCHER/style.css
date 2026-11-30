@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 20px;
+    background-color: #111317;
+    background-image:
+        linear-gradient(rgba(17, 19, 23, 0.84), rgba(17, 19, 23, 0.9)),
+        url("images.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f3efe6;
+    font-family: "Courier Prime", "Courier New", Consolas, Monaco, monospace;
+    font-variant-numeric: tabular-nums;
+}
+
+.layout {
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.panel {
+    background: rgba(24, 27, 33, 0.92);
+    border: 1px solid rgba(212, 175, 106, 0.24);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.brand {
+    text-align: center;
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+    border-bottom: 1px dashed rgba(243, 239, 230, 0.2);
+}
+
+.eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #d4af6a;
+    margin-bottom: 6px;
+}
+
+.brand h1 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #faf7f2;
+}
+
+.struk h2 {
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #b7b0a2;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.baris {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 6px 0;
+    font-size: 0.9rem;
+    letter-spacing: 0.01em;
+    color: #e6e0d4;
+}
+
+.baris span:first-child {
+    color: #aba496;
+}
+
+.baris.pemisah {
+    margin-top: 10px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(243, 239, 230, 0.22);
+}
+
+.baris.total {
+    margin-top: 10px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(212, 175, 106, 0.55);
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f5d697;
+}
+
+.baris.total span:first-child {
+    color: #f5d697;
+}
+
+.baris.kembalian {
+    margin-top: 4px;
+    font-weight: 700;
+    color: #faf7f2;
+}
+
+.debug h3 {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #d4af6a;
+    margin-bottom: 12px;
+}
+
+.debug p {
+    font-size: 0.84rem;
+    line-height: 1.65;
+    color: #d4cec2;
+    margin-bottom: 6px;
+}
+
+.debug p:last-child {
+    margin-bottom: 0;
+}
+
+.debug code {
+    padding: 2px 6px;
+    border-radius: 5px;
+    background: rgba(212, 175, 106, 0.12);
+    color: #f5d697;
+    font-size: 0.82rem;
+}
